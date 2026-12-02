@@ -84,7 +84,8 @@ An analytical exploration of 49 Marvel Cinematic Universe titles (2008–2025), 
 - Identified three movie-performance clusters.
 
 🔗 [View Project on GitHub](https://github.com/HariPrasad017/MCU-Intelligence-Dashboard)
-🔗 [Dashboard](hariprasad017.github.io/MCU-Intelligence-Dashboard]
+
+🌐 [Live Dashboard](https://hariprasad017.github.io/MCU-Intelligence-Dashboard/)
 ---
 
 ### 🎙️ 2. SPIDY AI – Intelligent Voice Assistant
@@ -105,9 +106,9 @@ An AI-powered voice assistant integrating multiple NLP models and conversational
 - Docker-based application packaging.
 - Deployment using Hugging Face Spaces.
 
-🔗 [Explore My GitHub Repositories]([https://github.com/HariPrasad017](https://github.com/HariPrasad017/Spidy_Voice_Assistance))
-🔗 [Live]([huggingface.co/spaces/HariPrasad017/SPIDY-VOICE-ASSISTANT])
+🔗 [View Project on GitHub](https://github.com/HariPrasad017/Spidy_Voice_Assistance)
 
+🤗 [Try Live Demo on Hugging Face](https://huggingface.co/spaces/HariPrasad017/SPIDY-VOICE-ASSISTANT)
 ---
 
 ## 📚 Other Learning & Project Work
